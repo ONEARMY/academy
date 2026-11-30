@@ -39,9 +39,10 @@ sidebar_label: - Overview
 | Sheets Per Day with full system (12mm)  | 10                    |
 
 
+<!--
 # 🌐 3D Model
 <iframe width="500" height="600" src="https://b2b.partcommunity.com/community/partcloud/embedded.html?route=embedded-viewer&name=Hot+Press+v1&model_id=96613&portal=b2b&noAutoload=true&autoRotate=false&hideMenu=true&topColor=%23FFFFFF&bottomColor=%23ffffff&cameraParams=false&varsettransfer=" frameborder="0" id="EmbeddedView-Iframe-96613" allowfullscreen></iframe>
-
+-->
 
 
 # 🌦 Pros & cons
