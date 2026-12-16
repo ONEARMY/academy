@@ -40,13 +40,29 @@ The shredder is the backbone of Precious Plastic, it allows you to shred plastic
 </div>
 </div>
 
+# 🧭 Which version should I build?
+
+We've improved the shredder over the years, and so has the community. Here's what you'll find:
+
+| | Version | What it is |
+|---|---|---|
+| 🎬 **From the video** | Shredder 2.0 | The version explained on this page. Great to understand how a shredder works. |
+| ⭐ **Latest Precious Plastic version** | Shredder small 3.3 | Our newest design, with all the improvements since the video. [See the project](https://community.preciousplastic.com/library/shredder-small-33) |
+| 🌎 **Community versions** | Different designs | Shredders improved by recyclers around the world. [See them below](#community) |
+
+**Planning to build one?** We recommend the latest version, [Shredder small 3.3](https://community.preciousplastic.com/library/shredder-small-33). Watch the video and read this page to understand the basics, then use the 3.3 files to build.
+
+**Don't want to build it yourself?** You can buy a shredder, parts or blades from machine builders on the [Bazar](https://bazar.preciousplastic.com/machines/shredder/).
+
 # 📓 Technical information
+
+These specs are for the version in the video. For Shredder small 3.3, check [its project page](https://community.preciousplastic.com/library/shredder-small-33).
 
 📓 Type | Single Shaft Shredder
 --- | ---
 💎 Version | 2.0
-💰 Price new material in NL | +/- €500 + motor
-💰 Price scrap material in NL | +/- €400
+💰 Price new material in NL | +/- €500 + motor (2019 prices)
+💰 Price scrap material in NL | +/- €400 (2019 prices)
 ⚖️ Weight | 90 kg
 📦 Dimension | 280 x 600 x 1142 mm
 ⚙️ Blade width | 5 mm, 6 mm
@@ -70,6 +86,8 @@ Build Shredder  | Machines needed | Skills needed
 --- | ---| ---
 <img style="margin-left: 0;" src="../assets/build/thumb-shredder.jpg" width="100"/>  | - Lathe <br> - Drill press <br> - Welding machine (not specific) <br> - Belt Sander | - Welding (intermediate) <br> - Machining (intermediate) <br> - Assembling (intermediate)<br> - Electronics (intermediate)
 
+Don't have the machines or skills? You can find a builder near you on the [map](https://community.preciousplastic.com/map), or buy a ready-made shredder on the [Bazar](https://bazar.preciousplastic.com/machines/shredder/).
+
 # ⚡️ Electronic box
 Explanation of the electric components inside this machine. More information and schematics can be found in the download-kit.
 
@@ -77,8 +95,8 @@ Explanation of the electric components inside this machine. More information and
 * <b>LED indicator:</b> LED that will shine with power (often found with Power switch).
 * <b>Power cable:</b> Common household power cable.
 
-> Pro-tip: Here is a [good forum topic about electronics](https://davehakkens.nl/community/forums/topic/the-big-electronics-topic/)
-
+> Got questions about the electronics? Ask in the [Questions](https://community.preciousplastic.com/questions) section.
+> 
 # 🛠 Tips & tricks while making
 - Take your time ensuring the box is square before any welding
 - Use locknuts and ensure bearing bolts are tight
@@ -158,14 +176,16 @@ Portable |
 </div>
 
 # 🙌 Useful Links
-- [⭐️Upgrade: Shredder 2.1](https://community.preciousplastic.com/library/shredder-21)
-- [Upgrade: Shredder efficiency](https://davehakkens.nl/community/forums/topic/shredder-efficiency/)
-- [Hack: Shredder & Extruder](https://davehakkens.nl/community/forums/topic/shredder-and-extrusion-industrial-electronics-2/)
-- [Hack: Human Powered Shredder](https://community.preciousplastic.com/library/human-powered-shredder)
+- [⭐️ Latest version: Shredder small 3.3](https://community.preciousplastic.com/library/shredder-small-33)
+- [Older upgrade: Shredder 2.1](https://community.preciousplastic.com/library/shredder-21)
+- [Buy a shredder, parts or blades on the Bazar](https://bazar.preciousplastic.com/machines/shredder/)
+- [Find shredded plastic or a shredder workspace near you on the map](https://community.preciousplastic.com/map)
+- Running a shredder workspace? [Create an organisation account](https://community.preciousplastic.com/sign-up/organisation) and get on the map.
 
 
 
 
-<p class="note">Are you interested to connect with the Precious Plastic community? Perhaps you want to learn more or share your own knowledge. Well you're in luck! We have created a <a href="https://community.preciousplastic.com/questions">Questions</a> section for the community to collaborate. Now if you want to chat with people locally and globally, check out the <a href="https://discord.gg/gwkbpsWbAB">Discord</a></p>
+<p class="note">Got a question? Head to the <a href="https://community.preciousplastic.com/questions">Questions</a> section and connect with recyclers around the world. Learned something others could use? <a href="https://community.preciousplastic.com/library">Share it as a project in the library</a>, so everyone can learn from it.</p>
 
+<p class="note">Everything in the Academy is free and open source, thanks to people who support us every month. <a href="https://community.preciousplastic.com/support">Become a Supporter</a>.</p>
 
