@@ -39,14 +39,13 @@ The shredder is the backbone of Precious Plastic, it allows you to shred plastic
 
 </div>
 </div>
-
 # 🧭 Which version should I build?
 
 We've improved the shredder over the years, and so has the community. Here's what you'll find:
 
 | | Version | What it is |
 |---|---|---|
-| 🎬 **From the video** | Shredder 2.0 | The version explained on this page. Great to understand how a shredder works. |
+| 🎬 **From the video** | Shredder 2.0 | The version explained on this page. Great to understand how a shredder works. [See the project](https://community.preciousplastic.com/library/shredder-small-20) |
 | ⭐ **Latest Precious Plastic version** | Shredder small 3.3 | Our newest design, with all the improvements since the video. [See the project](https://community.preciousplastic.com/library/shredder-small-33) |
 | 🌎 **Community versions** | Different designs | Shredders improved by recyclers around the world. [See them below](#community) |
 
@@ -68,9 +67,9 @@ These specs are for the version in the video. For Shredder small 3.3, check [its
 ⚙️ Blade width | 5 mm, 6 mm
 🔌 Voltage | 380V
 ⚡️ AMP | 5.8A
-- Nominal Power | 1.5 kW minimum
-- Nominal Torque | 300 Nm minimum
-- Output Speed | ±70 r/min
+💪 Nominal power | 1.5 kW minimum
+🔩 Nominal torque | 300 Nm minimum
+🔄 Output speed | ±70 r/min
 
 <!--
 ![Shredder V3](assets/build/shredderv3.jpg)
