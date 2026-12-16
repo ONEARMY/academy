@@ -39,6 +39,7 @@ The shredder is the backbone of Precious Plastic, it allows you to shred plastic
 
 </div>
 </div>
+
 # 🧭 Which version should I build?
 
 We've improved the shredder over the years, and so has the community. Here's what you'll find:
@@ -79,7 +80,7 @@ These specs are for the version in the video. For Shredder small 3.3, check [its
 -->
 
 
-# 🛠 Required machinery & skills
+# 🧰 Required machinery & skills
 Build Shredder  | Machines needed | Skills needed
 --- | ---| ---
 <img style="margin-left: 0;" src="../assets/build/thumb-shredder.jpg" width="100"/>  | - Lathe <br> - Drill press <br> - Welding machine (not specific) <br> - Belt Sander | - Welding (intermediate) <br> - Machining (intermediate) <br> - Assembling (intermediate)<br> - Electronics (intermediate)
@@ -95,7 +96,7 @@ Explanation of the electric components inside this machine. More information and
 
 > Got questions about the electronics? Ask in the [Questions](https://community.preciousplastic.com/questions) section.
 > 
-# 🛠 Tips & tricks while making
+# 👌 Tips & tricks while making
 - Take your time ensuring the box is square before any welding
 - Use locknuts and ensure bearing bolts are tight
 
@@ -146,7 +147,7 @@ Works with: | Sheetpress| Sheetpress <br> Injection <br> Compression | Sheetpres
 1. Sometimes the blades don’t grab the plastic. Try pushing the plastic towards the blades with the tool provided. <b>Never attempt to do that with your hands.</b>
 2. If plastic resistance exceeds the maximum torque of the motor, the machine will stop. Basically, there is too much plastic to be cut and the motor can’t make it. Switch on the machine and remove some of the clogged plastic.
 
-# 🌦 Pros & cons
+# 👍 Pros & cons
 
 Pros | Cons
 --- | ---
@@ -157,21 +158,29 @@ Portable |
 
 # 🌎 Built by the community
 
+Recyclers around the world have built their own versions of the shredder. Here are a few you can build yourself, with all the files shared in the library.
+
 <div class="j-slideshow">
-
-![Community Shredder](assets/Build/community/machinehack-shredder-4.jpg)
-
-![Community Shredder](assets/Build/community/machinehack-shredder-2.jpg)
-
-![Community Shredder](assets/Build/community/communityshredder1.jpg)
-
-![Community Shredder](assets/Build/community/shredder_community3.jpg)
-
-![Community Shredder](assets/Build/community/shredder_opo.jpg)
-
-![Community Shredder](assets/Build/community/shrednmould.jpg)
-
+<div>
+<img style="margin-left: 0;" src="../assets/Build/community/cyclette-shredder.jpg" alt="Cyclette Shredder by Precious Plastic Torino" />
+<p><b>Cyclette Shredder</b> by Precious Plastic Torino 🇮🇹<br>
+A bike-powered shredder, perfect for workshops and events. <a href="https://community.preciousplastic.com/library/make-a-cyclette-shredder">See the project →</a></p>
 </div>
+<div>
+<img style="margin-left: 0;" src="../assets/Build/community/mad-manual-shredder.jpg" alt="MAD-Manual Shredder by MAD Plastic" />
+<p><b>MAD-Manual Shredder</b> by MAD Plastic 🇵🇹<br>
+A hand-cranked shredder. No electricity needed, low cost and easy to build. Also available as a kit or ready-made on the Bazar. <a href="https://community.preciousplastic.com/library/mad-manual-shredder-10">See the project →</a></p>
+</div>
+<div>
+<img style="margin-left: 0;" src="../assets/Build/community/poly-hydraulic-shredder.jpg" alt="Hydraulic Shredder by Poly" />
+<p><b>Hydraulic Shredder</b> by Poly 🇨🇦<br>
+A shredder designed to be powerful and simple enough for anyone to use. Full CAD files, bill of materials and schematics included. <a href="https://community.preciousplastic.com/library/make-hydraulic-plastic-shredder">See the project →</a></p>
+</div>
+</div>
+
+Looking for more? [See all shredders made by the community →](https://community.preciousplastic.com/library?sort=MostRelevant&category=19&q=shredder)
+
+Built your own version? [Share it in the library](https://community.preciousplastic.com/library) so others can learn from it.
 
 # 🙌 Useful Links
 - [⭐️ Latest version: Shredder small 3.3](https://community.preciousplastic.com/library/shredder-small-33)
