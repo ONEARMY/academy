@@ -72,10 +72,9 @@ These specs are for the version in the video. For Shredder small 3.3, check [its
 - Nominal Torque | 300 Nm minimum
 - Output Speed | ±70 r/min
 
-
+<!--
 ![Shredder V3](assets/build/shredderv3.jpg)
 
-<!--
 # 🌐 3D Model
 <iframe width="500" height="500" src="https://b2b.partcommunity.com/community/partcloud/embedded.html?route=embedded-viewer&name=Shredder+Basic+V2.0&model_id=96649&portal=b2b&noAutoload=true&autoRotate=false&hideMenu=true&topColor=%23FFFFFF&bottomColor=%23ffffff&cameraParams=false&varsettransfer=" frameborder="0" id="EmbeddedView-Iframe-96649" allowfullscreen></iframe>
 -->
