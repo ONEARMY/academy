@@ -162,8 +162,7 @@ Recyclers around the world have built their own versions of the shredder. Here a
 
 <div class="j-slideshow">
 <div>
-<img style="margin-left: 0;" src="../assets/Build/community/cyclette-shredder.jpg" alt="Cyclette Shredder by Precious Plastic Torino" />
-<p><b>Cyclette Shredder</b> by Precious Plastic Torino 🇮🇹<br>
+<img style="margin-left: 0; width: 100%; height: 400px; object-fit: contain;" src="../assets/Build/community/cyclette-shredder.jpg" alt="Cyclette Shredder by Precious Plastic Torino" /><p><b>Cyclette Shredder</b> by Precious Plastic Torino 🇮🇹<br>
 A bike-powered shredder, perfect for workshops and events. <a href="https://community.preciousplastic.com/library/make-a-cyclette-shredder">See the project →</a></p>
 </div>
 <div>
