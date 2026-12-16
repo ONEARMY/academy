@@ -39,7 +39,8 @@ The shredder is the backbone of Precious Plastic, it allows you to shred plastic
 
 </div>
 </div>
-# 🧭 Which version should I build?
+
+# Which version should I build?
 
 We've improved the shredder over the years, and so has the community. Here's what you'll find:
 
