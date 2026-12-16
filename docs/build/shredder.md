@@ -39,7 +39,6 @@ The shredder is the backbone of Precious Plastic, it allows you to shred plastic
 
 </div>
 </div>
-
 # 🧭 Which version should I build?
 
 We've improved the shredder over the years, and so has the community. Here's what you'll find:
@@ -156,6 +155,8 @@ Option to granulate small flakes | Granulating is slow
 Relatively cheap | High in maintenance
 Portable |
 
+<a name="community"></a>
+
 # 🌎 Built by the community
 
 Recyclers around the world have built their own versions of the shredder. Here are a few you can build yourself, with all the files shared in the library.
@@ -166,13 +167,11 @@ Recyclers around the world have built their own versions of the shredder. Here a
 A bike-powered shredder, perfect for workshops and events. <a href="https://community.preciousplastic.com/library/make-a-cyclette-shredder">See the project →</a></p>
 </div>
 <div>
-<img style="margin-left: 0;" src="../assets/Build/community/mad-manual-shredder.jpg" alt="MAD-Manual Shredder by MAD Plastic" />
-<p><b>MAD-Manual Shredder</b> by MAD Plastic 🇵🇹<br>
+<img style="margin-left: 0; width: 100%; height: 400px; object-fit: contain;" src="../assets/Build/community/mad-manual-shredder.jpg" alt="MAD-Manual Shredder by MAD Plastic" /><p><b>MAD-Manual Shredder</b> by MAD Plastic 🇵🇹<br>
 A hand-cranked shredder. No electricity needed, low cost and easy to build. Also available as a kit or ready-made on the Bazar. <a href="https://community.preciousplastic.com/library/mad-manual-shredder-10">See the project →</a></p>
 </div>
 <div>
-<img style="margin-left: 0;" src="../assets/Build/community/poly-hydraulic-shredder.jpg" alt="Hydraulic Shredder by Poly" />
-<p><b>Hydraulic Shredder</b> by Poly 🇨🇦<br>
+<img style="margin-left: 0; width: 100%; height: 400px; object-fit: contain;" src="../assets/Build/community/poly-hydraulic-shredder.jpg" alt="Hydraulic Shredder by Poly" /><p><b>Hydraulic Shredder</b> by Poly 🇨🇦<br>
 A shredder designed to be powerful and simple enough for anyone to use. Full CAD files, bill of materials and schematics included. <a href="https://community.preciousplastic.com/library/make-hydraulic-plastic-shredder">See the project →</a></p>
 </div>
 </div>
