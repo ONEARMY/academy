@@ -7,13 +7,33 @@ sidebar_label: - Overview
 
 ![Shredder Pro](assets/build/shredderpro.jpg)
 
-# 📓 Shredder Pro information
+### What is this machine?
+
+The Shredder Pro is the big brother of our small shredder. It's built for workspaces that want to shred a lot more plastic: up to 50 kg per hour, depending on the flake size. It's stronger and more reliable, but also harder to build.
+
+Not sure you need a Pro? For starting out, workshops or education, the [small Shredder](https://community.preciousplastic.com/academy/build/shredder) is usually enough.
+
+### Which version should I build?
+
+| | Version | What it is |
+|---|---|---|
+| 📖 **On this page** | Shredder Pro 1.0 | The original double-shaft Shredder Pro. |
+| 🔄 **Updated version** | Shredder Pro 2.0 | The 1.0, updated to meet European (CE) safety standards. [See the project](https://community.preciousplastic.com/how-to/shrpro---20) |
+| ⭐ **Latest Precious Plastic version** | Shredder Pro by WEIMA 1.0 | A new design developed with WEIMA, an industrial shredder maker. The most robust and safe, but also the most complex to build. [See the project](https://community.preciousplastic.com/how-to/shredder-pro-by-weima-10) |
+| 🌎 **Community versions** | Different designs | Shredder Pros built and sold by recyclers around the world. [See them below](#community) |
+
+**Planning to build one?** We recommend the Shredder Pro by WEIMA. If it's too complex for your workshop, the 2.0 is a good option: it's the 1.0 with the safety issues fixed.
+
+**Don't want to build it yourself?** The Shredder Pro by WEIMA is available fully built, and so are spare parts like rotors and teeth sets, on the [Bazar](https://bazar.preciousplastic.com/machines/shredder-pro/).
+
+
+# 📓 Technical information
 
 | Name  |  Shredder Pro     |
 |----------|-------------|
 | 📓 Type   |     Double Shaft Shredder   |
 | 💎 Version   |     1.0   |
-| 💰 Price new material in NL |  +/- €2200 + motor |
+| 💰 Price new material in NL |  +/- €2200 + motor (2020 prices) |
 | ⚖️ Weight |   340 kg   |
 | 📦 Dimension   | 1205 x 550 x 1512 mm|
 | ⚙️ Blade width | 6 mm|
@@ -53,7 +73,7 @@ Granulating is possible with only this shredder, but this step will still be sli
 
 Compared to original V3 Precious Plastic machines, this machine is harder to build even though we tried to keep things simple. You’ll need proper machines and skills.
 
-This machine also requires specific equipment and a high powered motor making it a little harder to build from scrap. Be sure to fully read the bill of material to procure your components as your machine reliability depends of it.
+This machine also requires specific equipment and a high powered motor making it a little harder to build from scrap. Be sure to fully read the bill of material to procure your components as your machine reliability depends on it.
 
 # ♻️ Input & output
 
@@ -90,13 +110,39 @@ To obtain these sizes, you need to use the right mesh. Install a 7mm sieve on th
 ![Shredder Pro](assets/build/shredderpro-output.jpg)
 
 
+<a name="community"></a>
+
+# 🌎 Built by the community
+
+Recyclers around the world build and sell Shredder Pros. Here are a few you can get ready-made on the Bazar.
+
+<div class="j-slideshow">
+<div>
+<img style="margin-left: 0; width: 100%; height: 500px; object-fit: contain;" src="../assets/Build/community/mad-weima-shredder-pro.jpg" alt="Shredder Pro by WEIMA by MAD Plastic" /><p style="height: auto;"><b>Shredder Pro by WEIMA</b> by MAD Plastic 🇵🇹<br>
+The latest Shredder Pro, built fully assembled with extra improvements: an enclosed frame that catches the flakes, extra safety guards, and a smart motor control with slow start (solar-power friendly) and automatic unjamming. CE-certified. <a href="https://bazar.preciousplastic.com/machines/shredder-pro/shredder-pro-fully-built/shredder-pro-by-weima-1-0-improved-version-no-import-taxes-in-eu-vat-included/">See it on the Bazar →</a></p>
+</div>
+<div>
+<img style="margin-left: 0; width: 100%; height: 500px; object-fit: contain;" src="../assets/Build/community/bobba-shredder.jpg" alt="Bobba by L'Atelier des Recycleurs Fous" /><p style="height: auto;"><b>Bobba</b> by L'Atelier des Recycleurs Fous 🇫🇷<br>
+A compact, CE-certified shredder from one of the co-designers of the V4 shredder. Lighter and easier to move than a classic Shredder Pro, with forward and reverse, an emergency stop and a safety sensor on the hopper. Made almost entirely with local parts. <a href="https://bazar.preciousplastic.com/machines/shredder-pro/shredder-pro-fully-built/shredder-bobba-380v-ce-certified/">See it on the Bazar →</a></p>
+</div>
+<div>
+<img style="margin-left: 0; width: 100%; height: 500px; object-fit: contain;" src="../assets/Build/community/gmk2-granulator.jpg" alt="GMK2 Granulator by plasticpreneur" /><p style="height: auto;"><b>GMK2 Granulator</b> by plasticpreneur 🇦🇹<br>
+Not a shredder but a granulator: it turns plastic into fine, even flakes, ready for injection or extrusion. Compact, on wheels, with viewing windows and quick-release levers for easy cleaning. 18–53 kg/h depending on the sieve. CE-certified. <a href="https://bazar.preciousplastic.com/machines/shredder-pro/shredder-pro-fully-built/granulator-gmk2-plasticpreneur-ce-certified/">See it on the Bazar →</a></p>
+</div>
+</div>
+
+Looking for more? [See all Shredder Pros on the Bazar →](https://bazar.preciousplastic.com/machines/shredder-pro/)
+
 # 🙌 Useful Links
-* [ Buy or sell parts & machines on our bazar](https://bazar.preciousplastic.com)
-* [ Find a local machine shop on our map](https://community.preciousplastic.com/map)
-* [ Visit our projects for upgrades and hacks](https://community.preciousplastic.com/library)
-* [⭐️ How to setup a full Shredder workspace](spaces/shredder.md)
-* [⭐️ For questions go to our #build channel in Discord](https://discordapp.com/invite/XQDmQVT)
+* [⭐️ Latest version: Shredder Pro by WEIMA 1.0](https://community.preciousplastic.com/how-to/shredder-pro-by-weima-10)
+* [Shredder Pro 2.0](https://community.preciousplastic.com/how-to/shrpro---20)
+* [Buy or sell Shredder Pros and parts on the Bazar](https://bazar.preciousplastic.com/machines/shredder-pro/)
+* [Find a local machine shop on the map](https://community.preciousplastic.com/map)
+* [Find upgrades and hacks in the library](https://community.preciousplastic.com/library)
+* [How to set up a full Shredder workspace](spaces/shredder.md)
+* Running a shredder workspace? [Create an organisation account](https://community.preciousplastic.com/sign-up/organisation) and get on the map.
 
 
-<p class="note">Are you interested to connect with the Precious Plastic community? Perhaps you want to learn more or share your own knowledge. Well you're in luck! We have created a <a href="https://community.preciousplastic.com/questions">Questions</a> section for the community to collaborate. Now if you want to chat with people locally and globally, check out the <a href="https://discord.gg/gwkbpsWbAB">Discord</a></p>
+<p class="note">Got a question? Head to the <a href="https://community.preciousplastic.com/questions">Questions</a> section and connect with recyclers around the world. Learned something others could use? <a href="https://community.preciousplastic.com/library">Share it as a project in the library</a>, so everyone can learn from it.</p>
 
+> Everything in the Academy is free and open source, thanks to people who support us every month. <a href="https://community.preciousplastic.com/support">Become a Supporter</a>.
