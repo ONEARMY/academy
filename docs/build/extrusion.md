@@ -61,8 +61,8 @@ We've improved the extruder over the years, and so has the community. Here's wha
 
 | | Version | What it is |
 |---|---|---|
-| 🎬 **From the video** | Extrusion 2.0 | The version explained on this page. Great to understand how an extruder works. |
-| 💪 **Bigger version** | Extrusion Pro / EXTPRO 1.2 | Stronger machine for bigger production, like beams. [Extrusion Pro](https://community.preciousplastic.com/academy/build/extrusionpro) · [EXTPRO 1.2](https://community.preciousplastic.com/how-to/extpro---12) |
+| 🎬 **From the video** | Extrusion 1.0 | The version explained on this page. Great to understand how an extruder works. [See the project](https://community.preciousplastic.com/library/extruder-10)|
+| 💪 **Bigger version** | Extrusion Pro / EXTPRO 1.2 | Stronger machine for bigger production, like beams. [Extrusion Pro](https://community.preciousplastic.com/academy/build/extrusionpro) · [EXTPRO 1.2  library project](https://community.preciousplastic.com/how-to/extpro---12) |
 | 🌎 **Community versions** | Different designs | Extruders built by recyclers around the world. [See them below](#community) |
 
 **Don't want to build it yourself?** You can buy an extruder, parts or moulds from machine builders on the [Bazar](https://bazar.preciousplastic.com/machines/extruder/).
