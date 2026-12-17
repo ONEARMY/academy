@@ -64,7 +64,7 @@ It's stronger and more reliable than the basic extruder, but also harder and mor
 -->
 
 
-# 👍 Pros & cons
+# 🌦 Pros & cons
 
 ### Pros
 
