@@ -162,26 +162,35 @@ Relatively cheap | Not built to run long
 Large products possible |  Output is low
 User Friendly |
 
+<a name="community"></a>
+
 # 🌎 Built by the community
 
+Recyclers around the world have built their own versions of the extruder. Here are a few you can get ready-made on the Bazar.
+
 <div class="j-slideshow">
-
-![Community Extrusion](assets/Build/community/community_extrusion.jpg)
-
-![Community Extrusion](assets/Build/community/deskfactory.jpg)
-
-![Community Extrusion](assets/Build/community/machinehack-ppukraine.jpg)
-
-![Community Extrusion](assets/Build/community/machines-inajason.jpg)
-
-![Community Extrusion](assets/Build/community/tableextrusion.jpg)
-
+<div>
+<img style="margin-left: 0; width: 100%; height: 500px; object-fit: contain;" src="../assets/Build/community/benchtop-extruder.jpg" alt="Benchtop Extruder by Precious Plastic Melbourne" /><p style="height: auto;"><b>Benchtop Extruder</b> by Precious Plastic Melbourne 🇦🇺<br>
+A small hand-cranked extruder made for schools and education. Light, safe and ready to use out of the box, with an optional motor upgrade. <a href="https://bazar.preciousplastic.com/machines/extruder/extruder-fully-built/zephyr-bros-benchtop-extruder/">See it on the Bazar →</a></p>
+</div>
+<div>
+<img style="margin-left: 0; width: 100%; height: 500px; object-fit: contain;" src="../assets/Build/community/vivalab-portable-extruder.jpg" alt="Portable Extruder by VIVA Lab" /><p style="height: auto;"><b>Portable Extruder</b> by VIVA Lab 🇵🇹<br>
+The original Precious Plastic extruder, improved and redesigned to come apart, so it's easy to take to workshops and events. Open-source design, with speed and direction control. <a href="https://bazar.preciousplastic.com/machines/extruder/extruder-fully-built/complete-precious-plastic-machine-set-portable-version-clone-en/">See it on the Bazar →</a></p>
+</div>
+<div>
+<img style="margin-left: 0; width: 100%; height: 500px; object-fit: contain;" src="../assets/Build/community/c2po-extruder.jpg" alt="C2-PO by L'Atelier des Recycleurs Fous" /><p style="height: auto;"><b>C2-PO</b> by L'Atelier des Recycleurs Fous 🇫🇷<br>
+A sturdy, CE-certified extruder built by one of the co-designers of the V4 shredder. Made almost entirely with local parts, runs on 230V, and the design is open source. <a href="https://bazar.preciousplastic.com/machines/extruder/extruder-fully-built/c2po-extrusion-machine-ce-certified-clone/">See it on the Bazar →</a></p>
+</div>
+<div>
+<img style="margin-left: 0; width: 100%; height: 500px; object-fit: contain;" src="../assets/Build/community/emk2-extruder.jpg" alt="EMK2 by plasticpreneur" /><p style="height: auto;"><b>EMK2</b> by plasticpreneur 🇦🇹<br>
+A CE-certified extruder developed with industrial extrusion experts, for bigger objects and material testing. Comes with extra safety features, like an automatic stop if metal or wood gets in the barrel. <a href="https://bazar.preciousplastic.com/machines/extruder/extruder-fully-built/extruder-emk2-plasticpreneur-ce-certified-clone/">See it on the Bazar →</a></p>
+</div>
 </div>
 
-
-Looking for more? [See all extruders on the Bazar →](https://bazar.preciousplastic.com/machines/extruder/) or [all extruders made by the community →](https://community.preciousplastic.com/library?sort=MostRelevant&category=19&q=extruder)
+Looking for more? [See all extruders made by the community →](https://community.preciousplastic.com/library?sort=MostRelevant&category=19&q=extruder)
 
 Built your own version? [Share it in the library](https://community.preciousplastic.com/library) so others can learn from it.
+
 
 # 🙌 Useful Links
 - [Bigger version: Extrusion Pro](https://community.preciousplastic.com/academy/build/extrusionpro)
