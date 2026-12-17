@@ -80,7 +80,7 @@ These specs are for the version in the video. For Shredder small 3.3, check [its
 -->
 
 
-# 🧰 Required machinery & skills
+# 🛠 Required machinery & skills
 Build Shredder  | Machines needed | Skills needed
 --- | ---| ---
 <img style="margin-left: 0;" src="../assets/build/thumb-shredder.jpg" width="100"/>  | - Lathe <br> - Drill press <br> - Welding machine (not specific) <br> - Belt Sander | - Welding (intermediate) <br> - Machining (intermediate) <br> - Assembling (intermediate)<br> - Electronics (intermediate)
