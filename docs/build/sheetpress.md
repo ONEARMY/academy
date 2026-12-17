@@ -14,14 +14,31 @@ sidebar_label: - Overview
 
 ![Sheetpress](assets/build/sheetpress.jpg)
 
+### What is this machine?
 
-# 📓 Sheetpress information
+The Sheetpress turns shredded plastic into big, solid sheets of 1 × 1 metre, from 4 to 35 mm thick. You can cut, bend and build with them, like wood: furniture, shelves, panels, tabletops and more. It's the machine that recycles the most plastic in one go: up to 22 kg in a single sheet (and up to 50 kg on the 2.3).
+
+It's big, heavy and needs a strong power supply, so it's made for workspaces ready to produce. Just want to test sheets first? Try the [compression machine](https://community.preciousplastic.com/academy/build/compression) for small ones.
+
+### Which version should I build?
+
+| | Version | What it is |
+|---|---|---|
+| 📖 **On this page** | Sheetpress 1.0 | The original Sheetpress. [See the project](https://community.preciousplastic.com/library/sheetpress-10)|
+| ⭐ **Latest Precious Plastic version** | Sheetpress 2.3 | The 1.0 made safer (CE-certified), easier to move, and making standard-size sheets. [See the project](https://community.preciousplastic.com/how-to/spr---23) |
+| 🌎 **Community versions** | Different designs | Sheetpresses built by recyclers around the world. [See them below](#community) |
+
+**Planning to build one?** We recommend the 2.3. Use this page to understand the machine, then use the 2.3 files and manual to build.
+
+**Don't want to build it yourself?** You can buy a ready-made Sheetpress, parts or moulds on the [Bazar](https://bazar.preciousplastic.com/machines/sheetpress/).
+
+# 📓 Technical information
 | Specification                                 |             |
 |--------------------------------------|-----------------------|
 | 📓 Type                               | Sheetpress              |
-| 💎 Version                            | 1                     |
-| 💰 Price new material in NL            | +/- €2.550                |
-| 💰 Additional system (Cooling press + table)   | +/- €860                  |
+| 💎 Version                            | 1.0                   |
+| 💰 Price new material in NL            | +/- €2.550 (2020 prices)   |
+| 💰 Additional system (Cooling press + table)   | +/- €860 (2020 prices)  |
 | ⚖️ Weight                             | 450kg (Sheetpress)    |
 | 📦 Sheetpress Dimension               | 1620 X 1620 X 1780 mm |
 | 🔌 Voltage                            | 400V                  |
@@ -49,7 +66,7 @@ sidebar_label: - Overview
 
 ### Pros
 
-Low material cost in comparison with market machines, typically 10,000+ for systems that produce sheets greater or equal to  1mx1m.
+Low material cost in comparison with market machines, typically €10,000+ for systems that produce sheets greater or equal to  1mx1m.
 
 This is the first press we have seen that transfers heat through conduction alone, not convection or conduction and convection which is the typical heating technique. This makes the heating process faster and more energy efficient than the alternatives on the market.
 
@@ -57,7 +74,7 @@ Can be run by one person, most other systems require two people to operate.  No 
 
 With the full system you can heat and press sheets simultaneously which allows you to produce sheets much faster than a standalone Sheetpress which is typically the type of system available on the market.
 
-Ease of build and diversity of molds, the molds we have developed are comparatively simpler and cheaper to make than molds from other systems.
+Ease of build and diversity of moulds: the moulds we have developed are simpler and cheaper to make than moulds from other systems.
 
 ### Cons
 
@@ -72,7 +89,7 @@ The machine does not have wheels and is not moveable by human power, so it requi
 
 ### Plastic Input
 
-We have successfully pressed sheets from clean HDPE, LDPE, PP and PS. The press can take any type of flakes (small, medium large). We recommend using the large flakes produced from the shredder pro using with the large sieve. Since it reduces the amount of shredding. We have had success in pressing sheets made from non-shredded bottle caps, the melting time just increases slightly with a larger size of input material. Here is a chart to give an overview in different thicknesses, times and temperatures.
+We have successfully pressed sheets from clean HDPE, LDPE, PP and PS. The press can take any type of flakes (small, medium or large). We recommend large flakes from the Shredder Pro: no sieve needed, so you shred less. We have also pressed sheets from whole bottle caps; the melting time just increases slightly with bigger pieces. Here is a chart with thicknesses, times and temperatures.
 
  ⚠️ Important: you cannot press dirty plastic as it will leave burned residue on the mould which is very difficult to remove.
 
@@ -86,13 +103,14 @@ We have successfully pressed sheets from clean HDPE, LDPE, PP and PS. The press 
 
 
 
-### Playing with colors
-This is where there is room to play. You can basically mix any color as long as it is the same type of plastic. A few variables to play with, the size of the shredded plastic. Small, medium or large flakes will have a different effect. Also using transparent plastic in there gives an interesting layer of depth. More examples on the poster in the downloadkit
+### Playing with colours
+This is where there is room to play. You can mix any colour, as long as it's the same type of plastic. Flake size changes the look too: small, medium or large flakes each give a different effect. Adding transparent plastic gives an interesting layer of depth. More examples on the poster in the [Download Kit](https://community.preciousplastic.com/library/download-kit).
 
 ![Sheetpress colors](assets/build/sheetpress-colors.jpg)
+
 ### How many sheets at a time?
 
-We recommend pressing only one sheet at a time. It may be possible to press more efficiently by melting multiple at a time but we have not figured out how to cool them evenly yet. If you figure out a way, please share it on our online community!  
+We recommend pressing only one sheet at a time. It may be possible to press more efficiently by melting multiple at a time but we have not figured out how to cool them evenly yet. If you figure out a way, please [share it in the library](https://community.preciousplastic.com/library)!
 
 ### Sheet size
 
@@ -104,18 +122,19 @@ The aluminum pressing plates are 1220x1220mm but there is often an overflow from
 
 # 🙌 Useful Links
 
-* [Buy or sell parts & machines on our bazar](https://bazar.preciousplastic.com)
-* [Find a local machine shop on our map](https://community.preciousplastic.com/map)
-* [Visit our library for upgrades and hacks](https://community.preciousplastic.com/library)
-* [⭐️ How to setup a full Sheetpress workspace](spaces/sheetpress.md)
-* [⭐️ For questions go to our #build channel in Discord](https://discordapp.com/invite/XQDmQVT)
-* [⭐️ How to make a chair with sheets](https://community.preciousplastic.com/library/make-a-chair-with-bent-sheets)
-* [Forum post about building the Sheetpress system](https://davehakkens.nl/community/forums/topic/v4-sheet-press-system/)
-* [Forum post about building a big oven](https://davehakkens.nl/community/forums/topic/sheet-press-mould-oven/)
-* [Forum post about an alternative version](https://davehakkens.nl/community/forums/topic/v4-sheet-press-system/)
+* [⭐️ Latest version: Sheetpress 2.3](https://community.preciousplastic.com/how-to/spr---23)
+* [Buy or sell Sheetpresses, parts and moulds on the Bazar](https://bazar.preciousplastic.com/machines/sheetpress/)
+* [Find a local machine shop on the map](https://community.preciousplastic.com/map)
+* [Find upgrades and hacks in the library](https://community.preciousplastic.com/library)
+* [How to set up a full Sheetpress workspace](spaces/sheetpress.md)
+* [How to continuously produce sheets](https://community.preciousplastic.com/library/continuously-produce-sheets)
+* [How to make a chair with sheets](https://community.preciousplastic.com/library/make-a-chair-with-bent-sheets)
 * [How to bend sheets](https://community.preciousplastic.com/library/bend-plastic-sheets)
 * [How to build a shelving system with sheets](https://community.preciousplastic.com/library/make-a-shelving-system)
+* [See sheets made by the community on the Bazar](https://bazar.preciousplastic.com/raw-material/sheets/)
+* Running a sheet workspace? [Create an organisation account](https://community.preciousplastic.com/sign-up/organisation) and get on the map.
 
-<p class="note">Are you interested to connect with the Precious Plastic community? Perhaps you want to learn more or share your own knowledge. Well you're in luck! We have created a <a href="https://community.preciousplastic.com/questions">Questions</a> section for the community to collaborate. Now if you want to chat with people locally and globally, check out the <a href="https://discord.gg/gwkbpsWbAB">Discord</a></p>
+<p class="note">Got a question? Head to the <a href="https://community.preciousplastic.com/questions">Questions</a> section and connect with recyclers around the world. Learned something others could use? <a href="https://community.preciousplastic.com/library">Share it as a project in the library</a>, so everyone can learn from it.</p>
 
+> Everything in the Academy is free and open source, thanks to people who support us every month. <a href="https://community.preciousplastic.com/support">Become a Supporter</a>.
 
