@@ -175,12 +175,8 @@ A small, human-powered press for compression moulding. Simple to build with basi
 No machine needed: a spring-loaded mould that presses itself in a normal oven. A great low-cost way to start making sheets. <a href="https://community.preciousplastic.com/how-to/self-compressing-oven-mould-for-making-sheets">See the project →</a></p>
 </div>
 <div>
-<img style="margin-left: 0; width: 100%; height: 500px; object-fit: contain;" src="../assets/Build/community/compressor-oven-21.jpg" alt="Compressor Oven V2.1 by Andy's Recycling Machines" /><p style="height: auto;"><b>Compressor Oven V2.1</b> by Andy's Recycling Machines 🇪🇸<br>
-Built on the Precious Plastic 2.1 design, with a hydraulic jack instead of a car jack. For small sheets up to 30×30 cm. <a href="https://bazar.preciousplastic.com/machines/sheetpress/sheet-press-fully-built/v2.1-compressor-oven-most-economical-way-to-get-pressing">See it on the Bazar →</a></p>
-</div>
-<div>
 <img style="margin-left: 0; width: 100%; height: 500px; object-fit: contain;" src="../assets/Build/community/bio-press-20.jpg" alt="Bio Press 2.0 by Studio MBB" /><p style="height: auto;"><b>Bio Press 2.0</b> by Studio MBB<br>
-A 20-ton heated press that works as a compression machine and for testing new materials beyond plastic. <a href="https://bazar.preciousplastic.com/extras/heated-mould-press-bio-press-2.0-compression-moulder-20-ton-2000-watt-220vac-clone">See it on the Bazar →</a></p>
+A 20-ton heated press that works as a compression machine and for testing new materials beyond plastic. <a href="https://bazar.preciousplastic.com/machines/sheetpress/sheet-press-fully-built/compression-moulder-bio-press-2-0-heated-mould-press-20-ton-2000-watt-220vac-clone/">See it on the Bazar →</a></p>
 </div>
 </div>
 
