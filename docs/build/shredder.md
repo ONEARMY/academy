@@ -158,7 +158,7 @@ Portable |
 
 <a name="community"></a>
 
-# 🌎 Built by the community (11:17)
+# 🌎 Built by the community
 
 Recyclers around the world have built their own versions of the shredder. Here are a few you can build yourself, with all the files shared in the library.
 
