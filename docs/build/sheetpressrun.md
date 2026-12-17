@@ -38,19 +38,33 @@ You'll find the weights, temperatures and melting times for each sheet thickness
 ## Run Standalone Sheetpress
 
 1. Turn on the extraction hood and ventilation.
+
 2. Plug in the Sheetpress, check that the emergency stop is released and switch on the main power switch.
+
 3. Check the temperature for your type of plastic and set the PID controllers to it.
+
 4. Close the pressing plates using the bottle jack and wait for them to heat up.
+
 5. While the plates heat up, weigh your plastic.
+
 6. When the Sheetpress is at temperature, open the pressing plates by releasing pressure from the bottle jack.
+
 7. Place the bottom sheet of the mould on the bottom pressing plate and apply a layer of silicone oil. Make sure to remove any leftovers from the previous sheet.
+
 8. Place the mould frame in the centre of the sheet and apply a layer of silicone oil to the top of the frame.
+
 9. Load the plastic into the mould.
+
 10. Spread the plastic evenly inside the frame. Put slightly less in a 100 mm band along the inside edges.
+
 11. Oil the top sheet of the mould and place it oiled side down on the frame.
+
 12. Close the pressing plates using the bottle jack until the spring is fully compressed.
+
 13. 2 minutes before the end of the melting time, pump the jack again until you feel strong resistance.
+
 14. When the melting time is over, switch off the Sheetpress.
+
 15. Leave the mould in the press to cool under pressure. Once it's cool, open the plates and take out your sheet.
 
 Alternatively, you can take out the mould and weigh it down or clamp it, so the sheet cools outside the press.
@@ -58,27 +72,49 @@ Alternatively, you can take out the mould and weigh it down or clamp it, so the 
 ## Run the Full Sheetpress System
 
 1. Turn on the extraction hood and ventilation.
+
 2. Plug in the Sheetpress, check that the emergency stop is released and switch on the main power switch.
+
 3. Check the temperature for your type of plastic and set the PID controllers to it.
+
 4. Close the pressing plates using the bottle jack and wait for them to heat up.
+
 5. While the plates heat up, place the bottom sheet of the mould on the prep table and apply a layer of silicone oil. Make sure to remove any leftovers from the previous sheet.
+
 6. Place the mould frame in the centre of the sheet and apply a layer of silicone oil to the top of the frame.
+
 7. Weigh the plastic and load it into the mould. Need colour ideas? Check the poster in the [Download Kit](https://community.preciousplastic.com/library/download-kit).
+
 8. Spread the plastic evenly inside the frame. Put slightly less in a 100 mm band along the inside edges.
+
 9. Oil the top sheet of the mould and place it oiled side down on the frame.
+
 10. When the Sheetpress is at temperature, open the pressing plates by releasing pressure from the bottle jack.
+
 11. Position the prep table next to the open side of the Sheetpress.
+
 12. Use the sliding tool to push the mould from the prep table into the Sheetpress.
+
 13. Close the pressing plates using the bottle jack until the spring is fully compressed.
+
 14. While the plastic melts, prepare the next mould on the prep table (steps 5–9).
+
 15. 2 minutes before the end of the melting time, pump the jack again until you feel strong resistance.
+
 16. When the melting time is over, open the pressing plates of the Cooling Press by releasing pressure from the bottle jack.
+
 17. Open the pressing plates of the Sheetpress.
+
 18. Use the sliding tool to push the mould from the Sheetpress into the Cooling Press.
+
 19. Close the pressing plates of the Cooling Press using the bottle jack.
+
 20. Load the next mould into the Sheetpress and press it (steps 11–13).
+
 21. Repeat steps 14–20 until you're done. Each time you move a mould to the Cooling Press, stack it on top of the previous one.
+
 22. Finished? Switch off and close the Sheetpress.
+
 23. Clean the mould sheets and apply a layer of silicone oil to protect them from moisture between uses.
 
 Made more sheets than you need? [Sell them on the Bazar](https://bazar.preciousplastic.com/raw-material/sheets/).
