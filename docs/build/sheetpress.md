@@ -85,6 +85,7 @@ Compared with other Precious Plastic machines the Sheepress is significantly lar
 
 The machine does not have wheels and is not moveable by human power, so it requires a pallet/pump truck to move. Some other sheet pressing systems come with wheels but we opted not to for stability.
 
+<a name="input-output"></a>
 # ♻️ Input & output
 
 ### Plastic Input
