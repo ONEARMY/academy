@@ -22,12 +22,10 @@ sidebar_label: - Build it
 
 # Build a Shredder Pro
 
-So you want to shred plastic? Cool! We have 2 different shredders: the original small Shredder, and the Shredder Pro. This is the Pro - it's more robust, advanced and productive than the smaller one, but also more complex to build. But if you're familiar with building machines it's very doable, and you can also buy parts on the bazar. Or the whole machine! You could even sell them yourself. The Shredder is actually the most requested machine around the world! 
+So you want to shred plastic? Cool! We have two kinds of shredder: the original small [Shredder](https://community.preciousplastic.com/academy/build/shredder), and the Shredder Pro. This is the Pro - it's more robust, advanced and productive than the smaller one, but also more complex to build. But if you're familiar with building machines it's very doable, and you can also buy parts on the [Bazar](https://bazar.preciousplastic.com/machines/shredder-pro/). Or the whole machine! You could even [sell them yourself](https://bazar.preciousplastic.com/apply/). The Shredder is actually the most requested machine around the world!
 
+> Pro-tip: Building a Shredder Pro requires more advanced tools and skills than the normal shredder. The techniques are still fairly basic and can be found anywhere in the world, but the tolerances are much tighter. So make sure your tools and skills are up for the job.
 **Pro:**  Building a Shredder Pro requires a bit more advanced tools and skills than the normal shredder. The tools itself are still relative basic techniques and can be found anywhere in the world. But the tolerances are definitely tighter. So you need to make sure your tools and skills are up for the job
-
-
-> UPDATE 🚨 A new Shredder Pro is now available! Developed in collaboration with WEIMA, it’s more robust and safe but also more complex to build. You can find all the drawings and information to build and operate this machine <a href="https://community.preciousplastic.com/how-to/shredder-pro-by-weima-10">here</a></p>
 
 
 
@@ -52,6 +50,19 @@ So you want to shred plastic? Cool! We have 2 different shredders: the original 
 </div>
 </div>
 
+### Which version should I build?
+
+We've improved the Shredder Pro over the years. Here's what you'll find:
+
+| | Version | What it is |
+|---|---|---|
+| 🎬 **From the video** | Shredder Pro 1.0 | The original double-shaft Shredder Pro. [See the project](https://community.preciousplastic.com/library/shredder-pro-10) |
+| 🔄 **Updated version** | Shredder Pro 2.0 | The 1.0, updated to meet European (CE) safety standards. [See the project](https://community.preciousplastic.com/how-to/shrpro---20) |
+| ⭐ **Latest Precious Plastic version** | Shredder Pro by WEIMA 1.0 | A new design developed with WEIMA. The most robust and safe, but also the most complex to build. [See the project](https://community.preciousplastic.com/how-to/shredder-pro-by-weima-10) |
+
+**Planning to build one?** We recommend the [Shredder Pro by WEIMA](https://community.preciousplastic.com/how-to/shredder-pro-by-weima-10). If it's too complex for your workshop, the 2.0 is a good option: it's the 1.0 with the safety issues fixed, and most of the build below still applies.
+
+**Don't want to build it yourself?** You can buy a Shredder Pro, parts or blades from machine builders on the [Bazar](https://bazar.preciousplastic.com/machines/shredder-pro/).
 
 
 # 🛠 Required machinery & skills
@@ -59,6 +70,8 @@ Build Shredder Pro  | Machines needed | Skills needed
 --- | ---| ---
 <img style="margin-left: 0;" src="../assets/build/thumb-shredder-pro.jpg" width="150"/>  | - Lathe <br> - Drill press <br>- Milling machine <br> - Welding machine (not specific) <br> - Torq wrench <br> - M16 hand tap | - Welding (intermediate) <br> - Machining (expert) <br> - Assembling (expert)<br> - Electronics (expert)
 
+
+Don't have the machines or skills? You can find a machine shop near you on the [map](https://community.preciousplastic.com/map), or buy a ready-made Shredder Pro or parts on the [Bazar](https://bazar.preciousplastic.com/machines/shredder-pro/).
 
 # 🔩 Materials and parts
 
@@ -81,8 +94,7 @@ Nominal power is a value directly linked to nominal current. On most motors, you
 
 However, for a short amount of time, your motor will be able to deliver a higher power by having a higher current. This can be typically observed at the start of the rotation or when you encounter harder pieces to shred.
 
-But if the motor is capable of running at a higher power, this will damage it.
-We found that no motor should be run at more than 1,6 times their nominal current/power, and this will be controlled by the electronics box. See the recommendation paragraph for which power will work for your needs.
+But if it runs above its nominal power for too long, it will get damaged. We found that no motor should run at more than 1.6 times its nominal current or power. The electronic box takes care of this. See the recommendation paragraph for which power will work for your needs.
 
 ### Speed and torque
 
@@ -103,7 +115,7 @@ Speed can be then reduced through a gearbox, which is defined by a gearbox ratio
 A double axis shredder is a shredder that runs at a low speed. We recommend looking for a gearbox that will bring the output speed between 15 and 25 revolutions per minute.
 
 Torque is a relation between the output speed obtained and the motor’s power. The higher the torque will be, the tougher the shredder will be. To get a high torque you can increase the power of the motor or increase the gearbox ratio. Know that increasing gearbox ratio will lower the speed and productivity.
-For this shredder, we recommend a nominal torque of 1100N.m as a minimum and 2000N.m as a solid goal.
+For this shredder, we recommend a nominal torque of 1100 Nm as a minimum and 2000 Nm as a solid goal.
 
 ### Service Factor
 
@@ -151,7 +163,7 @@ We recommend following the assembly instructions of the manufacturer. Not follow
 
 ### Gears choice
 
-The gears transmit the power between the two shafts. Double shaft shredders work with low speed and high torque, so the gears need to be calculated for that torque. We recommended the following gear specs:
+The gears transmit the power between the two shafts. Double shaft shredders work with low speed and high torque, so the gears need to be calculated for that torque. We recommend the following gear specs:
 
 | Gear type | Module | No of teeth | Width (mm) | Hole diam. (mm) | Keyway (mm) |
 |-----------|--------|-------------|------------|-----------------|-------------|
@@ -189,7 +201,9 @@ All the laser cut parts are made with mild steel. They don’t require a specifi
 - 1 x 5V 500mA power supply
 
 ### Schematic link
-https://github.com/davehakkens/shredder-reverse/blob/master/Schematic.pdf
+[Download the schematic](https://github.com/davehakkens/shredder-reverse/blob/master/Schematic.pdf)
+
+> Got questions about the electronics? Ask in the [Questions](https://community.preciousplastic.com/questions) section.
 
 ### Electronic components
 
@@ -204,7 +218,7 @@ https://github.com/davehakkens/shredder-reverse/blob/master/Schematic.pdf
 - 1 x 3 position toggle switch
 
 ### Arduino code link
-https://github.com/davehakkens/shredder-reverse
+[See the Arduino code on GitHub](https://github.com/davehakkens/shredder-reverse)
 
 # 👌 Tips & tricks while making
 
@@ -217,25 +231,30 @@ There are two different types of blades. 13 teeth blades require more motor powe
 
 - To have a good balance in the shredder’s performance, we recommend to use 13 teeth blades on the shaft connected to the motor and 6 teeth blades on the opposite shaft. But you can choose and set up the shredder as you want.
 
-- The gap between the blades is 0,25mm. To reach that level of precision, it is good to keep all the parts clean while the machine is being assembled.
+- The gap between the blades is 0.25 mm. To reach that level of precision, it is good to keep all the parts clean while the machine is being assembled.
 
 - The blades are fixed to the shaft by two nuts on each side. It is recommended to tighten the nuts (100Nm at least) to prevent the plastic from entering between the blades and spacers.
 
-- The shafts are quite long and heavy. If you cannot use a good lathe, we recommend you to order them from a professional.
-Order multiple spacers for assembly adjustment.
+- The shafts are quite long and heavy. If you cannot use a good lathe, we recommend ordering them from a professional, or [buying them on the Bazar](https://bazar.preciousplastic.com/machines/shredder-pro/shredder-pro-parts/). Order multiple spacers for assembly adjustment.
 
 - Weld the tubes of the box, for faster cleaning (non structural weld)
 
-- Attach the moter: You will probably use a different motor than the one in the 3D model. So you will need to modify the frame.
+- Attach the motor: you will probably use a different motor than the one in the 3D files, so you will need to adjust the frame.
 
 # Additional Options
 
 ### Safety Hopper
 
-We designed a fully closed version of the hopper to prevent the plastic from jumping out and make it safer for people to use. The drawings are accessible in the download kit to laser cut. Make sure to choose the hopper you want before sending the files to laser cut.
+We designed a fully closed version of the hopper to prevent the plastic from jumping out and make it safer for people to use. We recommend it, especially if other people will use your shredder. The drawings are in the [library project](https://community.preciousplastic.com/library/shredder-pro-10), ready to laser cut. Make sure to choose the hopper you want before sending the files to laser cut.
 
 ### Different sieves
 
-You could use the shredder with no sieve, but in order to achieve different flake size standards - see input & output chapter - we provided different sieve designs to be cut. You can get your own drilled hole plates, but we designed these sieves to be the perfect sizes for our standards, with a denser holes concentration for efficiency and with a line for easy welding.
+You could use the shredder with no sieve, but in order to achieve different flake size standards (see the [input & output section](https://community.preciousplastic.com/academy/build/shredderpro#input-output)), we provided different sieve designs to be cut. You can get your own drilled hole plates, but we designed these sieves to be the perfect sizes for our standards, with a denser holes concentration for efficiency and with a line for easy welding.
 
-<p class="note">Are you interested to connect with the Precious Plastic community? Perhaps you want to learn more or share your own knowledge. Well you're in luck! We have created a <a href="https://community.preciousplastic.com/questions">Questions</a> section for the community to collaborate. Now if you want to chat with people locally and globally, check out the <a href="https://discord.gg/gwkbpsWbAB">Discord</a></p>
+# 🤝 Selling what you build?
+
+Building Shredder Pros or parts for others? [Create an organisation account](https://community.preciousplastic.com/sign-up/organisation) as a Machine Shop to get on the map, and [sell on the Bazar](https://bazar.preciousplastic.com/apply/) to reach recyclers around the world.
+
+<p class="note">Got a question? Head to the <a href="https://community.preciousplastic.com/questions">Questions</a> section and connect with recyclers around the world. Learned something others could use? <a href="https://community.preciousplastic.com/library">Share it as a project in the library</a>, so everyone can learn from it.</p>
+
+> Everything in the Academy is free and open source, thanks to people who support us every month. <a href="https://community.preciousplastic.com/support">Become a Supporter</a>.
