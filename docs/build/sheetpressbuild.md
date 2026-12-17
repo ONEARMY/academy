@@ -20,9 +20,9 @@ sidebar_label: - Build it
 
 # Build a Sheetpress
 
-Hi! It looks like you might want to build a Sheetpress? That is great! It's a very exciting machine that can recycle big amounts of plastic on a daily basis. And everytime you open up the machine it's a little suprise how the sheet comes out. But ok. Focus. We need to build it first. Watch this video to see how to make the machine in 20 minutes, or have a scroll down below to find out more about specific parts and machines you need to build it.
+Hi! It looks like you might want to build a Sheetpress? That is great! It's a very exciting machine that can recycle big amounts of plastic on a daily basis. And every time you open up the machine it's a little surprise how the sheet comes out. But ok. Focus. We need to build it first. Watch this video to see how this machine is made, or have a scroll down below to find out more about specific parts and machines you need to build it.
 
-> Pro tip: Before you build, make sure you to read all documentation. Its a big project so make sure you know where you're getting into.
+> Pro tip: Before you build, make sure you read all the documentation. It's a big project, so make sure you know what you're getting into.
 
 
 </div>
@@ -43,17 +43,30 @@ Hi! It looks like you might want to build a Sheetpress? That is great! It's a ve
 </div>
 </div>
 
+### Which version should I build?
+
+We've improved the Sheetpress over the years. Here's what you'll find:
+
+| | Version | What it is |
+|---|---|---|
+| 🎬 **From the video** | Sheetpress 1.0 | The version explained on this page and in the video. [See the project](https://community.preciousplastic.com/library/sheetpress-10) |
+| ⭐ **Latest Precious Plastic version** | Sheetpress 2.3 | The 1.0 made safer (CE-certified), easier to move, and making standard-size sheets. [See the project](https://community.preciousplastic.com/how-to/spr---23) |
+
+**Planning to build one?** We recommend the 2.3. Watch the video and read this page to understand the build, then use the 2.3 files and manual.
+
+**Don't want to build it yourself?** You can buy a Sheetpress, parts or moulds from machine builders on the [Bazar](https://bazar.preciousplastic.com/machines/sheetpress/).
+
 
 # 🛠 Required machinery & skills
 Build Sheetpress  | Machines needed | Skills needed
 --- | ---| ---
 <img style="margin-left: 0;" src="../assets/build/thumb-sheetpress.jpg" width="100"/>  | - Drill press <br> - Welding machine (not specific) <br>  - Lifting system (or some strong friends) | - Welding (expert) <br> - Machining (intermediate) <br> - Assembling (intermediate)<br> - Electronics (expert)
 
-
+Don't have the machines or skills? You can find a machine shop near you on the [map](https://community.preciousplastic.com/map), or buy a ready-made Sheetpress or parts on the [Bazar](https://bazar.preciousplastic.com/machines/sheetpress/).
 
 # 🔩 Materials and parts
 
-You need to make and buy parts. In the download-kit you can find the complete Bill of Materials. It's a list for the entire Sheetpress system. So it includes the Sheetpress, Cooling press and preparation table. Below you can find the commercial parts you need to buy and we go more in depth on where to look out for.
+You need to make and buy parts. In the [library project](https://community.preciousplastic.com/library/sheetpress-10) you can find the complete Bill of Materials. It's a list for the entire Sheetpress system, so it includes the Sheetpress, cooling press and preparation table. Below you can find the commercial parts you need to buy, and what to look out for.
 
 ### Jacks option & explanation
 
@@ -61,7 +74,7 @@ The type of jack used for both presses is a long-ram hydraulic bottle jack with 
 
 ### Slider and Spring Mechanism tube diameter
 
-The diameters of the tube for the slider and the spring mechanism are dependent on the diameter of the ram of the jack.  The inner section of the spring mechanism and hence the rail for the pressing plates should be the same diameter as the ram. As the outer section of the spring mechanism and the rail need to run smoothly their inner dimension is also dependant on the dimension of the ram on the jack. Ideally the outer dimension should be as thick as possible for strength, as long as your spring fits accordingly. These dimensions are very similar to the Injection barrel and plunger. If you have them left over from building the injection, see if they fit your jack, or try and find a jack that fits them. Alternatively you can modify them on a lathe to fit the jack.
+The diameters of the tube for the slider and the spring mechanism are dependent on the diameter of the ram of the jack.  The inner section of the spring mechanism and hence the rail for the pressing plates should be the same diameter as the ram. As the outer section of the spring mechanism and the rail need to run smoothly their inner dimension is also dependent on the dimension of the ram on the jack. Ideally the outer dimension should be as thick as possible for strength, as long as your spring fits accordingly. These dimensions are very similar to the [injection machine's](https://community.preciousplastic.com/academy/build/injection) barrel and plunger. If you have them left over from building the injection, see if they fit your jack, or try and find a jack that fits them. Alternatively you can modify them on a lathe to fit the jack.
 
 ### Spring choice
 
@@ -69,7 +82,7 @@ We used a die spring but you could also use a racing motorbike spring or any oth
 
 ### Heating element option & explanation
 
-We chose 300W cartridge heaters as our heat source. Cartridge heaters allow the heat to be transferred through conduction, as opposed to radiation, which is much more energy efficient than the alternative. Using many small heat sources spread across the heating plates as opposed to a few large heat sources allows the heat to be distributed evenly. Despite being small, 300w in the quantity that we used is more than a sufficient amount of heat to efficiently melt the common types of plastic we are processing.
+We chose 300 W cartridge heaters as our heat source. Cartridge heaters allow the heat to be transferred through conduction, as opposed to radiation, which is much more energy efficient than the alternative. Using many small heat sources spread across the heating plates as opposed to a few large heat sources allows the heat to be distributed evenly. Despite being small, 300w in the quantity that we used is more than a sufficient amount of heat to efficiently melt the common types of plastic we are processing.
 
 If you are going to modify the size of the Sheetpress, we found that one 300W element can sufficiently heat a 240x240mm 10mm thick plate of aluminium. Just adjust the number of these heating elements accordingly. Also note, that we offset the heating elements on the upper and lower heating plates to achieve more even heating.
 
@@ -85,6 +98,8 @@ We recommend using either 2mm stainless steel sheet or 2mm galvanised steel shee
 - Ensure you are using appropriate mould material
 - Ensure the initial distribution of shredded plastic is even (not piled up in the centre)
 
+Don't want to make your own moulds? Find sheet moulds on the [Bazar](https://bazar.preciousplastic.com/machines/sheetpress/sheet-press-parts/).
+
 ### Laser cut or not?
 
 If possible we recommend you laser cut all the sheet steel components, especially the support structure for the pressing plates. The advantages of laser cutting are both level of precision and dramatically reduced build time. If you are unable to get your parts laser cut you can cut the majority of them by hand from 100x6mm steel strip although some require a larger sheet such as the electronics box and the parts of the bottom support structure.
@@ -95,13 +110,15 @@ For the 6mm laser cut components we chose to use hot rolled (HRS 75F70) structur
 
 For the 2mm laser cut components we used 2mm Cold Rolled steel (CRS CR4) as high strength is not required.
 
+No laser cutter near you? You can also find laser-cut parts and kits on the [Bazar](https://bazar.preciousplastic.com/machines/sheetpress/sheet-press-kits/).
+
 ### Mould release
 
-We found silicone oil to be the best performing mould release. There are many alternatives, if you find a more available or better performing solution please share it in our online community!  
+We found silicone oil to be the best performing mould release. There are many alternatives. If you find a more available or better performing solution, please [share it in the library](https://community.preciousplastic.com/library)!
 
-### Cooling insulation interest and choice
+### Insulation choice
 
-For the insulation material we chose mineral wool. Mineral wool is widely available, soft so it can be cut easily and packed into irregular shaped cavities. It could be substituted for similar types of soft insulation as long as the temperature resistance is enough to. Glass wool is the next closest substitute, it is commonly made from partly recycled material but it is more expensive, less widely available and more  susceptible to damp and hence its life expectancy is shorter.
+For the insulation material we chose mineral wool. Mineral wool is widely available, and soft, so it can be cut easily and packed into irregular shaped cavities. It could be substituted for similar types of soft insulation, as long as the temperature resistance is high enough. Glass wool is the next closest substitute. It is commonly made from partly recycled material, but it is more expensive, less widely available and more susceptible to damp, so its life expectancy is shorter.
 
 # ⚡ Electronic box
 
@@ -109,22 +126,24 @@ For the insulation material we chose mineral wool. Mineral wool is widely availa
 
 ### Explanation of electric component roles
 
-The core of the system runs on the typical PID-SSR-Thermocouple-Heatsync combination which features in all of our machines.
+The core of the system runs on the typical PID, SSR, thermocouple and heat sink combination which features in all of our machines.
 
 The main difference is the addition of a mechanical relay, between the main power line in and the heating elements, triggered by the SSRs. This was added so that the current required to power the heating elements does not pass through the SSRs as during prototyping we have experienced them burning out despite being below the rated current.
 
 This is expected to be from the combination of current and heat conducting back down the cables. The mechanical relay provides a physical break and is larger preventing heat from building up inside the relays.
 
 There are two PID controllers, one for the top plate and one for the bottom plate.
-The k-type thermocouples we used are 3M in length in order to reach the right position on the heating plates.
+The k-type thermocouples we used are 3 m in length in order to reach the right position on the heating plates.
 
 Between the main power line and the PIDs there is a rotary switch to turn them on and off and an emergency stop.
 
-The heating elements are distributed evenly between each of the three phases. Each plates has one entire phase plus half of another which is shared by the two plates. E.g On the bottom plate ⅔ of the elements are on phase ⅓ of the elements are on phase two and on the top plate ⅓ of the elements are on phase 2 and ⅔ of the elements are on phase 3. The power supply from the control box enters the pressing plates and reaches a ceramic terminal, the ceramic terminal is used as it is capable of withstanding high temperatures.
+The heating elements are spread evenly over the three phases. Each plate has one full phase, plus half of a phase it shares with the other plate. For example: on the bottom plate, ⅔ of the elements are on phase 1 and ⅓ on phase 2. On the top plate, ⅓ are on phase 2 and ⅔ on phase 3.
 
-The heating elements are arranged in a 45° support structure array which is offset on the top and the bottom so that each the heating elements on one plate sit in the centre of the other plate.
+The power supply from the control box enters the pressing plates and reaches a ceramic terminal, which can withstand high temperatures.
 
-They are mounted inside an aluminium block which is mounted to the bottom of the aluminum plate to allow the heat to conduct easily.
+The heating elements are arranged in a 45° array, offset between top and bottom, so the heating elements on one plate sit in the centre of those on the other plate.
+
+They are mounted inside an aluminium block, which is mounted to the bottom of the aluminium plate to allow the heat to conduct easily.
 
 For the wiring inside the pressing plates we used ceramic insulated cable. Both when joining cables and attaching them to the terminals we used PTFE base heat shrink as it is capable of withstanding high temperatures.
 
@@ -135,6 +154,10 @@ It is mandatory to ground every individual metal component, both pressing plates
 Cable glands are used whenever a cable passes between the inside and the outside of the body to prevent moisture entering the system and to protect the cable from physical damage. They should be face down on the enclosure to prevent liquid pooling inside the glands.
 
 When wiring the control box, when each wire is screwed to a terminal a crimp is used to secure the wires properly in place.
+
+⚠️ This machine runs on 400 V and 32 A. If you're not experienced with three-phase power, have a qualified electrician check your wiring before you switch it on.
+
+> Got questions about the electronics? Ask in the [Questions](https://community.preciousplastic.com/questions) section.
 
 
 # 👌 Tips & tricks while making
@@ -153,7 +176,7 @@ The purpose of the drilling Jigs is to both ensure that the two holes used to mo
 
 2. Bolt the outside frames to the top pressing plate with the entire structure upside down. (Once welded turn over the structure)
 
-3. Take some offcuts from the beams to to position the bottom frame between the side frames. It should be 100mm from the ground to allow a pallet/pump truck to fit underneath when weld the bottom frame in place.
+3. Take some off cuts from the beams to position the bottom frame between the side frames. It should be 100mm from the ground to allow a pallet/pump truck to fit underneath. Then weld the bottom frame in place.
 
 ### Welding Pressing Plate Sequence
 
@@ -180,15 +203,20 @@ If you are building both the Sheetpress and Cooling Press make sure to weld the 
 
 ### Integrated ventilation
 
-It is possible to run the system without the ventilation but for the safety of you and the people around you we recommend to only turn the machine on when the extraction hood is attached and the ventilation system is turned on. As well as using the ventilation hood we also recommend ventilating the ambient space around the press. The ideal environment to operate the press would be an industrial spray painting room.
+**Always use the extraction hood and ventilation.** Melting plastic gives off fumes, so for your safety and the people around you, only turn the machine on when the hood is attached and the ventilation is running. Also ventilate the room around the press. The ideal place to run it is an industrial spray-painting room.
 
 ### Only Sheetpress or complete system
 
-You can make sheets with the Sheetpress alone but the process is slow. You have to wait for the Sheetpress to heat up and cool down for each sheet you make which means you can produce one or two sheets per day. For some people (e.g. craftsmen and artisans) this is acceptable but for many others a faster rate of production is desirable.
+You can make sheets with the Sheetpress alone, but the process is slow. You have to wait for it to heat up and cool down for each sheet, so you can produce one or two sheets per day. For some people (e.g. craftsmen and artisans) this is fine, but for many others a faster rate of production is better.
 
 To improve ease of use and efficiency we designed three tools to turn the Sheetpress in to a full-on production system. Adding a cooling press, prep table and sliding tool allows you to prepare, heat and cool sheets simultaneously. You are also able to transport them easily and safely between each three of these stages. This dramatically increases the rate of production. So if you are looking to setup an efficient production, build the whole system. If you don't have a lot of space or just want to make a few sheets, make the Sheetpress.
 
 ![Sheetpress run](assets/build/sheetpress-system.jpg)
 
-<p class="note">Are you interested to connect with the Precious Plastic community? Perhaps you want to learn more or share your own knowledge. Well you're in luck! We have created a <a href="https://community.preciousplastic.com/questions">Questions</a> section for the community to collaborate. Now if you want to chat with people locally and globally, check out the <a href="https://discord.gg/gwkbpsWbAB">Discord</a></p>
+# 🤝 Selling what you build?
 
+Building Sheetpresses or parts for others? [Create an organisation account](https://community.preciousplastic.com/sign-up/organisation) as a Machine Shop to get on the map, and [sell on the Bazar](https://bazar.preciousplastic.com/apply/) to reach recyclers around the world.
+
+<p class="note">Got a question? Head to the <a href="https://community.preciousplastic.com/questions">Questions</a> section and connect with recyclers around the world. Learned something others could use? <a href="https://community.preciousplastic.com/library">Share it as a project in the library</a>, so everyone can learn from it.</p>
+
+> Everything in the Academy is free and open source, thanks to people who support us every month. <a href="https://community.preciousplastic.com/support">Become a Supporter</a>.
